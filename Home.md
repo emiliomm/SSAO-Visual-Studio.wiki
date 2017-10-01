@@ -1,5 +1,11 @@
 Welcome to the SSAO-Visual-Studio wiki!
 
+# Gallery
+
+![](https://github.com/emiliomm/SSAO-Visual-Studio/blob/master/Images/snip_20171001195435.png)
+![](https://github.com/emiliomm/SSAO-Visual-Studio/blob/master/Images/snip_20171001195455.png)
+![](https://github.com/emiliomm/SSAO-Visual-Studio/blob/master/Images/snip_20171001195509.png)
+
 # Execute
 
 You need the libraries freeglut, glew and glm. You can download the necessary files in the project, just unzip the file named LibrariesNeeded.zip in the root of the project.
